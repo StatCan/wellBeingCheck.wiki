@@ -1,4 +1,4 @@
-                       **  Well-Being Application list of Sprints**
+                     #  Well-Being Application list of Sprints
 
 [Well-Being Check Sprint 1 ](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-1)
 
