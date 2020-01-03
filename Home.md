@@ -1,4 +1,4 @@
-[Sprint1 ](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-1)
+[Well-Being Check Sprint 1 ](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-1)
 
 # Well-Being Check Sprint 2: 13 Jan-17 Jan
 
