@@ -1,4 +1,6 @@
-                     #  Well-Being Application list of Sprints
+#                            Well-Being Application list of Sprints
+***
+
 # QDRC testing Milestone: 
 
    [Well-Being Check Sprint 1 ](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-1)
@@ -30,3 +32,5 @@
 [Well-Being Check Sprint 12](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-12)
 
 
+
+***
