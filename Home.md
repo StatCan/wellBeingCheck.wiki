@@ -1,7 +1,6 @@
 #                            Well-Being Application list of Sprints
 ***
-
-# QDRC testing Milestone: 
+# [QRDC Testing Milestone:](https://github.com/StatCan/wellBeingCheck/milestone/1)
 
    [Well-Being Check Sprint 1 ](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-1)
 
@@ -9,7 +8,7 @@
 
    [Well-Being Check Sprint 3](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-3)
 
-# App Store first release Milestone:  
+# [App Store first release Milestone: ](https://github.com/StatCan/wellBeingCheck/milestone/2) 
 
    [Well-Being Check Sprint 4](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-4)
 
@@ -17,7 +16,8 @@
 
    [Well-Being Check Sprint 6](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-6)
 
-# Production release Milestone: 
+
+# [Production Release Milestone](https://github.com/StatCan/wellBeingCheck/milestone/3) 
 
 [Well-Being Check Sprint 7](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-7)
 
