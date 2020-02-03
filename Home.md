@@ -35,14 +35,13 @@
 
 [Well-Being Check Sprint 12](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-12)
 
-UX project: 
-First login : 
+# UX project: 
+
+## First login : 
 1.	https://xd.adobe.com/view/7ecefbb5-64f2-4d90-bc68-ab705904fd21-2b9d/ (English)
 2.	https://xd.adobe.com/view/487064c3-91d2-432d-bcf4-1dfa1486e8bc-1d23/ (French)
-Second login :
+## Second login :
 3.	https://xd.adobe.com/view/8bfe944e-f9cf-46cc-ac96-d937f0c5ccde-dead/(English)
 4.	https://xd.adobe.com/view/20c7471a-08b6-491c-ae7d-8112697374b0-7594/ (French)
-
-
 
 ***
