@@ -5,9 +5,6 @@ Every time the user click and START MY SURVEY  we have to check the terms and co
 # Dashborad:  
 Dashboard line doesn’t mean anything to the user need to be changed. 
 
-# Future action: 
-Exit Strategies as we cannot uninstall the app
-Problem notice 
 # Webview review from apple 
 << Dear Developer,
 We identified one or more issues with a recent delivery for your app, "Well-Being Check" 1.0.0 (1). Your delivery was successful, but you may wish to correct the following issues in your next delivery: 
@@ -15,3 +12,6 @@ ITMS-90809: Deprecated API Usage - Apple will stop accepting submissions of apps
 After you’ve corrected the issues, you can upload a new binary to App Store Connect. 
 Best regards,
 The App Store Team>>
+
+# Future action: 
+Exit Strategies as we cannot uninstall the app
