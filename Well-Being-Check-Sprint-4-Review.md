@@ -4,7 +4,8 @@ Based on apple policy we cannot prevent user from using the application we can p
 Every time the user click and START MY SURVEY  we have to check the terms and conditions (ON/OFF) and take the right redirection. 
 # Dashborad:  
 Dashboard line doesn’t mean anything to the user need to be changed. 
-issue with displaying the picture in different devices sizes. we work of sending device size to the webAPI to calculate the size.
+
+Issue with displaying the picture in different devices sizes. we work of sending device size to the webAPI to calculate the size.
 
 # Webview review from apple 
 << Dear Developer,
