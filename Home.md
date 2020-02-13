@@ -18,8 +18,11 @@
 
    [Well-Being Check Sprint 5](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-5)
 
+   [Well-Being Check Sprint 5 Review ](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-5-Review)
+
    [Well-Being Check Sprint 6](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-6)
 
+   [Well-Being Check Sprint 6 Review ](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-6-Review)
 
 # [Production Release Milestone :](https://github.com/StatCan/wellBeingCheck/milestone/3) 
 
