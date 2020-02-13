@@ -10,7 +10,7 @@
 
    [Well Being Check Sprint 3 Review](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-3-Review)
 
-# [QRDC Testing second round Milestone:](https://github.com/StatCan/wellBeingCheck/milestone/5)
+# [QRDC Testing second round Milestone:](https://github.com/StatCan/wellBeingCheck/milestone/4)
 
 # [App Store first release Milestone: ](https://github.com/StatCan/wellBeingCheck/milestone/2) 
 
