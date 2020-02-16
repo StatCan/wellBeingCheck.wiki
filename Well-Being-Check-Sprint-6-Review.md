@@ -1,7 +1,7 @@
 
 Well Being Check Sprint 6 Review:
 # Present :
-Jiangong, Saqib, Phat,Armon, Ali
+Jiangong, Saqib, Phat, Armon, Ali
 # WebAPI:
 * mobile application Side must handle all the http status code after webAPIs calls
 * Here the list of status code
