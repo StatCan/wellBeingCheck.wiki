@@ -50,6 +50,6 @@
 3.	https://xd.adobe.com/view/8bfe944e-f9cf-46cc-ac96-d937f0c5ccde-dead/ (English)
 4.	https://xd.adobe.com/view/20c7471a-08b6-491c-ae7d-8112697374b0-7594/ (French)
 
-## First login and Second login:
+## First login and Second login (Final version):
 1.   https://xd.adobe.com/view/17b2c6fa-f198-4235-a6b8-c009f13f2a7c-42e1/ (English)
   
