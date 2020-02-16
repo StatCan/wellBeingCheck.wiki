@@ -51,4 +51,4 @@
 4.	https://xd.adobe.com/view/20c7471a-08b6-491c-ae7d-8112697374b0-7594/ (French)
 
 ## First login and Second login:
-1.      https://xd.adobe.com/view/17b2c6fa-f198-4235-a6b8-c009f13f2a7c-42e1/(English)
+1.      https://xd.adobe.com/view/17b2c6fa-f198-4235-a6b8-c009f13f2a7c-42e1/ (English)
