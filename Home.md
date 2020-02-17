@@ -53,4 +53,4 @@
 ## First login and Second login (Final version):
 1.   https://xd.adobe.com/view/17b2c6fa-f198-4235-a6b8-c009f13f2a7c-42e1/ (English)
   
-APK Release 
+APK Release [APK download](https://github.com/StatCan/wellBeingCheck/wiki/APK-Download)
