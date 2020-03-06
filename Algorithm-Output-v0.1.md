@@ -10,7 +10,7 @@ Chosen One Hour Time Intervals (24h format):
 ---------------------------------------------------------
 
 Chosen Intervals for Day: 1
-9,2,1,5,11
+9,2,1,5,11 (BUG:  2am, 1am and 5am should not be there - should be looking at the array above)
 Chosen Intervals for Day: 2
 10,12,8,9,13
 Chosen Intervals for Day: 3
