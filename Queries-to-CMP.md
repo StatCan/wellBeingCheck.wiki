@@ -6,5 +6,7 @@ select distinct(user_agent) from case_attempts order by db_created_date desc;
 ```
 2 To query the graphdata corresponding to a particula deviceId
 ```sql
-select (eq_initial_data) from 
+select EQ_INITIAL_DATA from CASES c
+join SAMPLE_UNITS su on c.SAMPLE_UNIT_ID = su.ID
+where c.SURVEY_SPECIFIC_ID='myIphone6seM';
 ```
