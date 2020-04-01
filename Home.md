@@ -61,4 +61,4 @@
 1. 	https://xd.adobe.com/view/ca39cd40-767f-45eb-4901-60fabecde161-bc08/ (English)
 
   
-APK Release [APK download](https://github.com/StatCan/wellBeingCheck/wiki/APK-Download)
+APK Release [APK download](https://github.com/StatCan/wellBeingCheck/tree/master/Deployment)
