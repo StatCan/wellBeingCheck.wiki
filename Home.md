@@ -47,6 +47,11 @@
 
 [Well-Being Check Sprint 12 Review ](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-12-Review)
 
+[Well-Being Check Sprint 13](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-13)
+
+[Well-Being Check Sprint 13 Review ](https://github.com/StatCan/wellBeingCheck/wiki/Well-Being-Check-Sprint-13-Review)
+
+
 
 # UX project: 
 
