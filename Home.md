@@ -67,3 +67,8 @@
 
   
 APK Release [APK download](https://github.com/StatCan/wellBeingCheck/tree/master/Deployment)
+
+
+
+Branch Solution to make sure what we use: https://github.com/StatCan/wellBeingCheck/wiki/Solution-branch-18-october-2021
+
